@@ -1,12 +1,17 @@
 ![](images.png)
 
-¡Bienvenidos a la wiki de prácticas 2019 del Máster Biodiversidad y medioambiente de la UMA!
+**¡Bienvenidos a la wiki de prácticas del Máster Biodiversidad y medioambiente de la UMA!**
 
-El objetivo principal de esta wiki es hacer accesibles el material para la práctica del máster.
+El objetivo principal de esta wiki es hacer accesible el material para la práctica.
 
 # Material e información relevante
 
-- Presentación teórica. [(Presentación)](Teoria_UMA_2019.pdf)
-- Datos ejercicio. [(Datos)](Datos_UMA_2019.csv)
+- Presentación teórica. [(Presentación)](UMA_20190124.pdf)
+- Datos ejercicio. [(Datos)](datos_uma_2019.csv)
 - Código en R. [(Código)](Rcode_UMA_2019.R)
+
+# Otros
+
+- Modelo de crecimiento exponencial negativo de una cohorte. [(Notas)](ExponentialDecay.pdf)
+
 
