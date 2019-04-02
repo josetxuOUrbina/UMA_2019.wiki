@@ -16,4 +16,8 @@ El objetivo principal de esta wiki es hacer accesible el material para la práct
 - Gráficas. [(Gráficas)](UMA_2019_20190124.zip)
 - Selectividad [(Notas)](selectividad_A.pdf)
 
+# Métodos de cálculo abundancia absoluta
+
+- Abundancia absoluta [(Notas)](AbundanciaAbsoluta_20190402.pdf)
+
 
